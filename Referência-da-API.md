@@ -11,10 +11,10 @@
 
  Membros                        | Descrições                              
 --------------------------------|---------------------------------------------
-``[`n_tree`](#classn__tree_1a8976720b944489bf99586869e65ed002)`()` | Construtor.
-``[`n_tree`](#classn__tree_1aa981ec8be6406345cbcaff6d7b6b3b03)`(const `[`n_tree`](#classn__tree)` & model)` | Construtor de cópia.
-``[`n_tree`](#classn__tree)` & `[`operator=`](#classn__tree_1ae5b9073c708be234d33bb97af1eb33d7)`(const `[`n_tree`](#classn__tree)` & model)` | Operador de cópia.
-``[`~n_tree`](#classn__tree_1a6750a357ff7ec2c0a40d8fcf38fa988b)`()` | Destrutor.
+[`n_tree`](#classn__tree_1a8976720b944489bf99586869e65ed002)`()` | Construtor.
+[`n_tree`](#classn__tree_1aa981ec8be6406345cbcaff6d7b6b3b03)`(const `[`n_tree`](#classn__tree)` & model)` | Construtor de cópia.
+[`n_tree`](#classn__tree)` & `[`operator=`](#classn__tree_1ae5b9073c708be234d33bb97af1eb33d7)`(const `[`n_tree`](#classn__tree)` & model)` | Operador de cópia.
+[`~n_tree`](#classn__tree_1a6750a357ff7ec2c0a40d8fcf38fa988b)`()` | Destrutor.
 `bool `[`is_leaf`](#classn__tree_1acc5ed6a2f28348816c02208791d3630e)`()` | Determina se a árvore é uma folha.
 `bool `[`empty`](#classn__tree_1ab7a9910d64a08b840294349d06984e5f)`()` | Determina se a árvore está vazia.
 `T `[`min`](#classn__tree_1a4205cec41cb3710b80544811ff3339ca)`()` | Obtém o menor valor da árvore.
@@ -26,18 +26,18 @@
 
 ## Membros
 
-#### ``[`n_tree`](#classn__tree_1a8976720b944489bf99586869e65ed002)`()` 
+#### [`n_tree`](#classn__tree_1a8976720b944489bf99586869e65ed002)`()` 
 
 Construtor.
 
-#### ``[`n_tree`](#classn__tree_1aa981ec8be6406345cbcaff6d7b6b3b03)`(const `[`n_tree`](#classn__tree)` & model)` 
+#### [`n_tree`](#classn__tree_1aa981ec8be6406345cbcaff6d7b6b3b03)`(const `[`n_tree`](#classn__tree)` & model)` 
 
 Construtor de cópia.
 
 #### Parâmetros
 * `model` Objeto modelo
 
-#### ``[`n_tree`](#classn__tree)` & `[`operator=`](#classn__tree_1ae5b9073c708be234d33bb97af1eb33d7)`(const `[`n_tree`](#classn__tree)` & model)` 
+#### [`n_tree`](#classn__tree)` & `[`operator=`](#classn__tree_1ae5b9073c708be234d33bb97af1eb33d7)`(const `[`n_tree`](#classn__tree)` & model)` 
 
 Operador de cópia.
 
@@ -47,7 +47,7 @@ Operador de cópia.
 #### Retorna
 [n_tree](#classn__tree)& Cópia do objeto modelo
 
-#### ``[`~n_tree`](#classn__tree_1a6750a357ff7ec2c0a40d8fcf38fa988b)`()` 
+#### [`~n_tree`](#classn__tree_1a6750a357ff7ec2c0a40d8fcf38fa988b)`()` 
 
 Destrutor.
 
