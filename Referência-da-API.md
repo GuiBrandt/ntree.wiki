@@ -23,6 +23,7 @@
 `T `[`popleft`](#classen__tree_1a5bb691b544baa55b6b8afadcf1b72da1)`()` | Remove o menor valor da árvore e retorna.
 `void `[`insert`](#classen__tree_1ab6f1d0b1e19410a8430b5481b62124d3)`(const T & data)` | Insere uma informação na árvore.
 `void `[`remove`](#classen__tree_1a21f0b953de21e6e503f9d888118d6c5c)`(const T & data)` | Exclui uma informação da árvore.
+`bool `[`includes`](#classen__tree_includes)`(const T & data)` | Determina se uma informação existe na árvore.
 
 ## Membros
 
@@ -112,5 +113,12 @@ Exclui uma informação da árvore.
 
 #### Parâmetros
 * `data` Dados a serem removidos
+
+#### `bool `[`includes`](#classen__tree_includes)`(const T & data)`
+
+Determina se uma informação existe na árvore
+
+#### Parâmetros
+* `data` Dados a serem procurados
 
 Gerado por [Moxygen](https://sourcey.com/moxygen)
